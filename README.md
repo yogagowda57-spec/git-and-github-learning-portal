@@ -36,7 +36,7 @@ The goal is to help learners truly understand **why** Git exists before learning
 # ✨ Features
 
 - 📚 Beginner-friendly learning roadmap
-- 🎯 Scenario-based learning
+- 🎯 Scenario-based learning with real word example
 - 💻 Interactive Git terminal simulator
 - 🤖 AI Mentor powered by Google Gemini
 - 🧠 Smart quizzes with instant feedback
